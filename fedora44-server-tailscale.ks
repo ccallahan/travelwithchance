@@ -71,7 +71,7 @@ firewall-offline-cmd --add-port=41641/udp
 # tailscaled isn't running inside the installer chroot, so this runs as a
 # one-shot unit on first boot. Leave TS_AUTHKEY empty to join manually later
 # with `sudo tailscale up`.
-TS_AUTHKEY=""
+TS_AUTHKEY="tskey-auth-kq8rCYUZHb11CNTRL-Rps2DBuxB6CmkZnt8hE5BCgBsa7eudpS"
 
 if [ -n "$TS_AUTHKEY" ]; then
   install -m 0600 /dev/null /etc/tailscale-authkey
