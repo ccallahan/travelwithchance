@@ -1,506 +1,858 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Travel guides for neurodivergent travelers · Travel with Chance</title>
-  <meta name="description" content="Practical travel guides for neurodivergent adults and families: airports, flights, hotels, pacing, and sensory planning, from Travel with Chance.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Neurodivergent travel planning — smooth flights, quiet hotels, and backup plans built in. I plan predictable, low-sensory trips for neurodivergent adults and families.">
 
-  <link rel="canonical" href="https://blog.travelwithchance.com/">
-  <link rel="icon" type="image/svg+xml" href="https://blog.travelwithchance.com/theme/favicon.svg">
-  <meta name="theme-color" content="#0d1322">
+  <title>Travel with Chance — Neurodivergent Travel Planning</title>
 
+  <link rel="canonical" href="https://www.travelwithchance.com/">
+  <link rel="icon" type="image/svg+xml" href="https://www.travelwithchance.com/theme/favicon.svg">
+
+  <!-- Link previews (Facebook, iMessage, Slack, X) -->
   <meta property="og:site_name" content="Travel with Chance">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://blog.travelwithchance.com/">
-  <meta property="og:title" content="Travel guides for neurodivergent travelers · Travel with Chance">
-  <meta property="og:description" content="Practical travel guides for neurodivergent adults and families: airports, flights, hotels, pacing, and sensory planning, from Travel with Chance.">
-  <meta property="og:image" content="https://blog.travelwithchance.com/theme/og-default.png">
+  <meta property="og:url" content="https://www.travelwithchance.com/">
+  <meta property="og:title" content="Travel with Chance — Neurodivergent Travel Planning">
+  <meta property="og:description" content="Neurodivergent travel planning — smooth flights, quiet hotels, and backup plans built in. I plan predictable, low-sensory trips for neurodivergent adults and families.">
+  <meta property="og:image" content="https://www.travelwithchance.com/theme/og-default.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="alternate" type="application/atom+xml" title="Travel with Chance travel guides" href="https://blog.travelwithchance.com/feeds/all.atom.xml">
 
-  <link rel="preload" href="https://blog.travelwithchance.com/theme/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="https://blog.travelwithchance.com/theme/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="https://blog.travelwithchance.com/theme/css/main.css">
+  <!-- Preconnect for Google Fonts performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Inter: highly legible variable-weight font optimised for screen reading -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://www.travelwithchance.com/theme/css/main.css">
 
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "Blog", "description": "Practical travel guides for neurodivergent adults and families: airports, flights, hotels, pacing, and sensory planning, from Travel with Chance.", "name": "Travel with Chance travel guides", "publisher": {"@type": "Organization", "name": "Travel with Chance", "url": "https://www.travelwithchance.com/"}, "url": "https://blog.travelwithchance.com/"}
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Per trip. For groups of more than three people who need services, the fee is also charged for each person beyond the third."}, "name": "Is the $250 fee per person or per trip?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "The no-fee option is paid for by commissions from travel partners such as hotels and airlines, so there is no planning fee for you."}, "name": "How is Booking Assistance free?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "All sales of the planning fee are final once services have been fully rendered, as determined by Travel with Chance. Individual partners, such as airlines and hotels, may have their own refund policies. Ask me or the partner, and I will let you know what applies to your booking."}, "name": "What is your refund policy?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "It is a 30-minute conversation about where you want to go, what you need, and which option fits your trip. There is zero commitment."}, "name": "What happens in the free consultation?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "No. If you would rather not talk on a call, email me and we can work in writing."}, "name": "Do I have to talk on a call?"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "TravelAgency", "description": "Neurodivergent travel planning \u2014 smooth flights, quiet hotels, and backup plans built in. I plan predictable, low-sensory trips for neurodivergent adults and families.", "email": "chance.callahan@fora.travel", "founder": {"@type": "Person", "name": "Chance Callahan"}, "image": "https://www.travelwithchance.com/theme/chance.webp", "name": "Travel with Chance", "priceRange": "$250 custom trip planning", "sameAs": ["https://www.facebook.com/travelwithchancec", "https://www.instagram.com/travelwithchancec", "https://www.tiktok.com/@travelwithchancec", "https://bsky.app/profile/travelwithchance.com"], "url": "https://www.travelwithchance.com/"}
   </script>
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-94LL521SSD"></script>
+  <!-- Meta Pixel Code -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-94LL521SSD');
-  </script>
-  <script>
-    (function (c, l, a, r, i, t, y) {
-      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
-      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
-      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
-    })(window, document, 'clarity', 'script', 'xyzx7sdo12');
-  </script>
-  <script>
-    !function (f, b, e, v, n, t, s) {
-      if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
-      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = [];
-      t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
-    }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', '679638104387291');
     fbq('track', 'PageView');
   </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=679638104387291&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "xyzx7sdo12");
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-94LL521SSD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-94LL521SSD');
+  </script>
 </head>
+
+
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header class="site-header" id="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="https://blog.travelwithchance.com/">
-        <img src="https://blog.travelwithchance.com/theme/favicon.svg" alt="" width="34" height="34">
-        Travel with Chance <span class="brand-sub">Guides</span>
+  <!-- Skip-to-content for keyboard / screen-reader users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ── Navigation ─────────────────────────────────── -->
+  <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+    <div class="container nav-inner">
+
+      <a href="https://www.travelwithchance.com/" class="nav-logo" aria-label="Travel with Chance home">
+        <span class="nav-logo-icon" aria-hidden="true">✈</span>
+        Travel with Chance
       </a>
-      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav class="nav" id="site-nav" aria-label="Main">
-        <a href="https://blog.travelwithchance.com/" aria-current="page">All guides</a>
-        <a href="https://www.travelwithchance.com/#how-it-works">How it works</a>
-        <a href="https://www.travelwithchance.com/pricing">Pricing</a>
-        <a href="https://www.travelwithchance.com/about">About</a>
-        <a href="https://www.travelwithchance.com/plan" class="btn btn-primary">Plan a trip</a>
-      </nav>
+
+      <!-- Mobile hamburger button -->
+      <button class="nav-toggle"
+              id="nav-toggle"
+              aria-expanded="false"
+              aria-controls="nav-links"
+              aria-label="Open navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6"  x2="21" y2="6"  />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="https://www.travelwithchance.com/#how-it-works">How It Works</a></li>
+        <li><a href="https://www.travelwithchance.com/#services">Services</a></li>
+        <li><a href="https://www.travelwithchance.com/#pricing">Pricing</a></li>
+        <li><a href="https://www.travelwithchance.com/blog.html">Blog</a></li>
+            <li><a href="https://www.travelwithchance.com/pages/about-chance.html">About Chance</a></li>
+        <li>
+          <a href="https://secure.foratravel.com/intake/sHRQWTXpeX" class="btn btn--primary btn--sm">
+            Free Consultation
+          </a>
+        </li>
+      </ul>
+
     </div>
-  </header>
+  </nav>
+  <!-- ── /Navigation ────────────────────────────────── -->
 
-  <main id="main">
-<section class="sky-head" aria-labelledby="page-heading">
-  <div class="sky" aria-hidden="true">
-  <svg viewBox="0 0 1600 520" preserveAspectRatio="xMidYMid slice">
-    <circle cx="1254.3" cy="20.6" r="1.17" fill="#f4f1ff" opacity="0.87"/>
-    <circle cx="1249.6" cy="19.5" r="0.57" fill="#f4f1ff" opacity="0.72"/>
-    <circle cx="949.7" cy="318.2" r="1.36" fill="#f4f1ff" opacity="0.41"/>
-    <circle cx="922.1" cy="513.8" r="1.06" fill="#f4f1ff" opacity="0.86"/>
-    <circle cx="243.8" cy="229.4" r="1.63" fill="#ffe2b8" opacity="0.4"/>
-    <circle cx="432.8" cy="175.1" r="0.97" fill="#f4f1ff" opacity="0.73" class="twinkle" style="animation-duration:4.5s;animation-delay:-6.2s"/>
-    <circle cx="1323.9" cy="132.0" r="0.52" fill="#f4f1ff" opacity="0.57"/>
-    <circle cx="120.2" cy="146.0" r="0.67" fill="#f4f1ff" opacity="0.41"/>
-    <circle cx="543.8" cy="253.1" r="1.38" fill="#f4f1ff" opacity="0.86"/>
-    <circle cx="717.1" cy="456.7" r="0.65" fill="#f4f1ff" opacity="0.71"/>
-    <circle cx="904.0" cy="336.5" r="0.75" fill="#f4f1ff" opacity="0.4"/>
-    <circle cx="642.6" cy="203.1" r="1.9" fill="#ffe2b8" opacity="0.55"/>
-    <circle cx="23.1" cy="113.7" r="0.93" fill="#f4f1ff" opacity="0.87"/>
-    <circle cx="1388.2" cy="389.3" r="0.53" fill="#f4f1ff" opacity="0.7"/>
-    <circle cx="1583.9" cy="426.0" r="0.64" fill="#f4f1ff" opacity="0.73"/>
-    <circle cx="342.8" cy="3.2" r="0.95" fill="#f4f1ff" opacity="0.88"/>
-    <circle cx="177.3" cy="350.6" r="0.54" fill="#f4f1ff" opacity="0.85"/>
-    <circle cx="1460.5" cy="338.9" r="1.05" fill="#f4f1ff" opacity="0.9"/>
-    <circle cx="468.3" cy="264.9" r="0.75" fill="#f4f1ff" opacity="0.85"/>
-    <circle cx="244.5" cy="203.9" r="0.54" fill="#f4f1ff" opacity="0.47"/>
-    <circle cx="572.3" cy="182.0" r="1.07" fill="#f4f1ff" opacity="0.92"/>
-    <circle cx="1103.0" cy="28.9" r="1.05" fill="#f4f1ff" opacity="0.84"/>
-    <circle cx="1357.3" cy="159.1" r="0.71" fill="#f4f1ff" opacity="0.74"/>
-    <circle cx="1130.6" cy="63.6" r="0.47" fill="#ffe2b8" opacity="0.47" class="twinkle" style="animation-duration:4.3s;animation-delay:-5.1s"/>
-    <circle cx="575.8" cy="5.1" r="1.2" fill="#f4f1ff" opacity="0.74" class="twinkle" style="animation-duration:6.2s;animation-delay:-2.9s"/>
-    <circle cx="1272.3" cy="357.6" r="0.63" fill="#f4f1ff" opacity="0.6" class="twinkle" style="animation-duration:8.1s;animation-delay:-5.9s"/>
-    <circle cx="582.0" cy="168.1" r="1.1" fill="#f4f1ff" opacity="0.78"/>
-    <circle cx="952.3" cy="180.9" r="0.89" fill="#f4f1ff" opacity="0.66"/>
-    <circle cx="203.9" cy="394.2" r="0.68" fill="#f4f1ff" opacity="0.46"/>
-    <circle cx="78.9" cy="66.2" r="0.58" fill="#f4f1ff" opacity="0.49"/>
-    <circle cx="817.4" cy="97.0" r="0.59" fill="#f4f1ff" opacity="0.9" class="twinkle" style="animation-duration:5.6s;animation-delay:-8.6s"/>
-    <circle cx="1383.5" cy="188.2" r="0.72" fill="#f4f1ff" opacity="0.93"/>
-    <circle cx="306.3" cy="315.9" r="1.69" fill="#f4f1ff" opacity="0.6" class="twinkle" style="animation-duration:7.9s;animation-delay:-6.5s"/>
-    <circle cx="810.9" cy="199.1" r="0.57" fill="#f4f1ff" opacity="0.72" class="twinkle" style="animation-duration:6.7s;animation-delay:-6.4s"/>
-    <circle cx="1296.7" cy="307.2" r="0.57" fill="#ffe2b8" opacity="0.73"/>
-    <circle cx="245.2" cy="23.4" r="0.44" fill="#f4f1ff" opacity="0.69"/>
-    <circle cx="1115.6" cy="55.2" r="1.1" fill="#f4f1ff" opacity="0.69"/>
-    <circle cx="541.2" cy="164.9" r="0.59" fill="#f4f1ff" opacity="0.68"/>
-    <circle cx="1251.7" cy="463.7" r="1.05" fill="#ffe2b8" opacity="0.56"/>
-    <circle cx="1326.0" cy="119.8" r="0.48" fill="#f4f1ff" opacity="0.4" class="twinkle" style="animation-duration:5.3s;animation-delay:-7.9s"/>
-    <circle cx="185.4" cy="11.2" r="0.69" fill="#f4f1ff" opacity="0.73"/>
-    <circle cx="641.5" cy="265.8" r="0.73" fill="#f4f1ff" opacity="0.43"/>
-    <circle cx="1005.2" cy="472.5" r="0.48" fill="#ffe2b8" opacity="0.39"/>
-    <circle cx="1522.0" cy="509.6" r="0.68" fill="#f4f1ff" opacity="0.94"/>
-    <circle cx="743.4" cy="514.6" r="0.46" fill="#ffe2b8" opacity="0.43"/>
-    <circle cx="930.1" cy="369.9" r="0.43" fill="#f4f1ff" opacity="0.51"/>
-    <circle cx="1539.9" cy="106.6" r="0.53" fill="#f4f1ff" opacity="0.51"/>
-    <circle cx="423.0" cy="142.3" r="0.48" fill="#f4f1ff" opacity="0.45" class="twinkle" style="animation-duration:4.5s;animation-delay:-5.9s"/>
-    <circle cx="282.0" cy="93.2" r="1.12" fill="#ffe2b8" opacity="0.39"/>
-    <circle cx="376.8" cy="5.0" r="1.48" fill="#f4f1ff" opacity="0.75"/>
-    <circle cx="568.8" cy="183.7" r="0.73" fill="#ffe2b8" opacity="0.73"/>
-    <circle cx="1067.6" cy="261.9" r="0.91" fill="#f4f1ff" opacity="0.88"/>
-    <circle cx="14.7" cy="157.2" r="0.66" fill="#f4f1ff" opacity="0.61"/>
-    <circle cx="490.9" cy="118.1" r="0.46" fill="#f4f1ff" opacity="0.42"/>
-    <circle cx="1132.1" cy="30.8" r="0.47" fill="#f4f1ff" opacity="0.84"/>
-    <circle cx="1395.4" cy="415.6" r="1.16" fill="#f4f1ff" opacity="0.73" class="twinkle" style="animation-duration:6.5s;animation-delay:-0.3s"/>
-    <circle cx="1020.4" cy="56.7" r="1.39" fill="#ffe2b8" opacity="0.68"/>
-    <circle cx="1517.2" cy="0.2" r="1.0" fill="#f4f1ff" opacity="0.65"/>
-    <circle cx="1145.8" cy="199.3" r="1.03" fill="#f4f1ff" opacity="0.8"/>
-    <circle cx="317.9" cy="486.1" r="1.86" fill="#f4f1ff" opacity="0.44"/>
-    <circle cx="1301.9" cy="283.8" r="0.86" fill="#f4f1ff" opacity="0.36"/>
-    <circle cx="1164.6" cy="201.7" r="1.78" fill="#f4f1ff" opacity="0.45"/>
-    <circle cx="1526.9" cy="393.9" r="0.5" fill="#f4f1ff" opacity="0.66"/>
-    <circle cx="1135.7" cy="421.4" r="0.58" fill="#f4f1ff" opacity="0.72"/>
-    <circle cx="384.0" cy="305.7" r="0.47" fill="#f4f1ff" opacity="0.59" class="twinkle" style="animation-duration:4.4s;animation-delay:-8.6s"/>
-    <circle cx="1192.1" cy="64.5" r="0.66" fill="#f4f1ff" opacity="0.72" class="twinkle" style="animation-duration:8.4s;animation-delay:-5.4s"/>
-    <circle cx="519.8" cy="178.7" r="1.1" fill="#f4f1ff" opacity="0.74" class="twinkle" style="animation-duration:4.6s;animation-delay:-4.8s"/>
-    <circle cx="225.7" cy="451.8" r="0.71" fill="#f4f1ff" opacity="0.77"/>
-    <circle cx="874.9" cy="310.3" r="0.49" fill="#ffe2b8" opacity="0.64"/>
-    <circle cx="378.6" cy="196.3" r="1.77" fill="#f4f1ff" opacity="0.63"/>
-    <circle cx="1449.7" cy="145.2" r="0.7" fill="#f4f1ff" opacity="0.54"/>
-    <circle cx="523.5" cy="33.2" r="0.66" fill="#ffe2b8" opacity="0.42"/>
-    <circle cx="17.5" cy="54.6" r="0.85" fill="#f4f1ff" opacity="0.89"/>
-    <circle cx="799.8" cy="493.9" r="0.85" fill="#f4f1ff" opacity="0.57" class="twinkle" style="animation-duration:6.9s;animation-delay:-0.4s"/>
-    <circle cx="727.4" cy="458.7" r="1.98" fill="#f4f1ff" opacity="0.87"/>
-    <circle cx="126.3" cy="418.0" r="1.05" fill="#f4f1ff" opacity="0.85"/>
-    <circle cx="1454.3" cy="100.5" r="0.84" fill="#f4f1ff" opacity="0.74"/>
-    <circle cx="337.6" cy="380.6" r="0.89" fill="#f4f1ff" opacity="0.46"/>
-    <circle cx="130.6" cy="1.1" r="0.93" fill="#ffe2b8" opacity="0.83"/>
-    <circle cx="1141.2" cy="110.7" r="1.73" fill="#f4f1ff" opacity="0.4"/>
-    <circle cx="1031.1" cy="312.8" r="0.99" fill="#f4f1ff" opacity="0.6"/>
-    <circle cx="748.6" cy="236.5" r="0.91" fill="#f4f1ff" opacity="0.74"/>
-    <circle cx="1386.7" cy="158.0" r="0.69" fill="#f4f1ff" opacity="0.85" class="twinkle" style="animation-duration:4.4s;animation-delay:-5.2s"/>
-    <circle cx="1103.4" cy="35.7" r="1.04" fill="#f4f1ff" opacity="0.77" class="twinkle" style="animation-duration:5.9s;animation-delay:-6.4s"/>
-    <circle cx="65.1" cy="95.8" r="1.05" fill="#ffe2b8" opacity="0.49"/>
-    <circle cx="213.7" cy="359.2" r="1.16" fill="#f4f1ff" opacity="0.57"/>
-    <circle cx="682.6" cy="235.4" r="0.71" fill="#ffe2b8" opacity="0.85"/>
-    <circle cx="89.9" cy="428.9" r="1.0" fill="#f4f1ff" opacity="0.76" class="twinkle" style="animation-duration:7.2s;animation-delay:-4.8s"/>
-    <circle cx="702.5" cy="409.4" r="1.98" fill="#f4f1ff" opacity="0.56"/>
-    <circle cx="497.3" cy="194.4" r="0.9" fill="#f4f1ff" opacity="0.79"/>
-    <circle cx="1125.2" cy="505.0" r="0.51" fill="#f4f1ff" opacity="0.87"/>
-    <circle cx="1054.1" cy="458.3" r="0.57" fill="#f4f1ff" opacity="0.82"/>
-    <circle cx="789.2" cy="39.7" r="0.52" fill="#f4f1ff" opacity="0.72" class="twinkle" style="animation-duration:8.4s;animation-delay:-3.0s"/>
-    <circle cx="37.5" cy="40.4" r="1.2" fill="#ffe2b8" opacity="0.54"/>
-    <circle cx="779.7" cy="337.8" r="1.14" fill="#ffe2b8" opacity="0.59" class="twinkle" style="animation-duration:4.7s;animation-delay:-7.7s"/>
-    <circle cx="504.6" cy="211.1" r="0.76" fill="#f4f1ff" opacity="0.68"/>
-    <circle cx="1281.1" cy="236.6" r="0.93" fill="#ffe2b8" opacity="0.92"/>
-    <circle cx="695.7" cy="449.9" r="0.89" fill="#ffe2b8" opacity="0.72"/>
-    <circle cx="708.1" cy="306.5" r="0.89" fill="#ffe2b8" opacity="0.68"/>
-    <circle cx="655.2" cy="297.9" r="0.57" fill="#f4f1ff" opacity="0.58"/>
-    <circle cx="1218.7" cy="514.4" r="0.64" fill="#f4f1ff" opacity="0.47"/>
-    <circle cx="288.3" cy="412.5" r="0.93" fill="#f4f1ff" opacity="0.59"/>
-    <circle cx="1035.2" cy="82.3" r="0.79" fill="#f4f1ff" opacity="0.88"/>
-    <circle cx="969.9" cy="52.0" r="0.77" fill="#f4f1ff" opacity="0.39"/>
-    <circle cx="490.3" cy="384.3" r="0.51" fill="#f4f1ff" opacity="0.91"/>
-    <circle cx="1025.6" cy="21.3" r="0.85" fill="#f4f1ff" opacity="0.87" class="twinkle" style="animation-duration:4.5s;animation-delay:-4.4s"/>
-    <circle cx="1466.1" cy="314.2" r="0.64" fill="#f4f1ff" opacity="0.51"/>
-    <circle cx="1028.3" cy="47.9" r="0.89" fill="#f4f1ff" opacity="0.52"/>
-    <circle cx="609.3" cy="391.0" r="0.88" fill="#f4f1ff" opacity="0.76" class="twinkle" style="animation-duration:5.9s;animation-delay:-8.1s"/>
-    <circle cx="385.1" cy="256.9" r="0.44" fill="#f4f1ff" opacity="0.65"/>
-    <circle cx="679.6" cy="320.3" r="0.97" fill="#f4f1ff" opacity="0.68"/>
-    <circle cx="636.0" cy="290.0" r="1.17" fill="#f4f1ff" opacity="0.84"/>
-    <circle cx="531.0" cy="370.5" r="0.84" fill="#f4f1ff" opacity="0.87"/>
-    <circle cx="140.9" cy="469.9" r="0.5" fill="#f4f1ff" opacity="0.45"/>
-    <circle cx="623.9" cy="190.4" r="0.73" fill="#f4f1ff" opacity="0.47"/>
-    <circle cx="1105.8" cy="49.2" r="0.94" fill="#ffe2b8" opacity="0.62"/>
-    <circle cx="932.9" cy="491.3" r="1.5" fill="#f4f1ff" opacity="0.45"/>
-    <circle cx="877.2" cy="366.8" r="1.03" fill="#f4f1ff" opacity="0.38"/>
-    <circle cx="1338.7" cy="57.8" r="0.93" fill="#f4f1ff" opacity="0.56"/>
-    <circle cx="833.9" cy="272.5" r="0.55" fill="#f4f1ff" opacity="0.35"/>
-    <circle cx="384.7" cy="139.5" r="1.17" fill="#ffe2b8" opacity="0.6"/>
-    <circle cx="908.7" cy="208.6" r="0.49" fill="#f4f1ff" opacity="0.53"/>
-    <circle cx="1128.3" cy="236.6" r="1.31" fill="#ffe2b8" opacity="0.67"/>
-    <circle cx="1096.3" cy="200.3" r="0.54" fill="#f4f1ff" opacity="0.77"/>
-    <circle cx="831.4" cy="34.7" r="0.98" fill="#f4f1ff" opacity="0.36" class="twinkle" style="animation-duration:6.1s;animation-delay:-3.4s"/>
-    <circle cx="1334.4" cy="103.9" r="0.64" fill="#f4f1ff" opacity="0.68"/>
-    <circle cx="1312.0" cy="468.8" r="0.81" fill="#f4f1ff" opacity="0.47"/>
-    <circle cx="1591.1" cy="164.7" r="0.68" fill="#f4f1ff" opacity="0.95"/>
-    <circle cx="216.6" cy="464.2" r="0.73" fill="#ffe2b8" opacity="0.6"/>
-    <circle cx="149.4" cy="339.7" r="1.1" fill="#f4f1ff" opacity="0.8"/>
-    <circle cx="775.9" cy="69.0" r="0.91" fill="#f4f1ff" opacity="0.36" class="twinkle" style="animation-duration:6.3s;animation-delay:-4.4s"/>
-    <circle cx="850.3" cy="350.9" r="0.97" fill="#f4f1ff" opacity="0.67"/>
-    <circle cx="69.2" cy="179.3" r="1.08" fill="#f4f1ff" opacity="0.66"/>
-    <circle cx="338.2" cy="209.5" r="1.02" fill="#f4f1ff" opacity="0.8"/>
-    <circle cx="1150.7" cy="204.2" r="0.95" fill="#f4f1ff" opacity="0.51"/>
-    <circle cx="1047.5" cy="92.8" r="1.19" fill="#f4f1ff" opacity="0.87"/>
-    <circle cx="278.8" cy="120.0" r="0.41" fill="#f4f1ff" opacity="0.73"/>
-    <circle cx="1277.9" cy="17.1" r="0.77" fill="#f4f1ff" opacity="0.89"/>
-    <circle cx="641.7" cy="499.9" r="0.81" fill="#ffe2b8" opacity="0.86"/>
-    <circle cx="1125.8" cy="303.1" r="1.63" fill="#f4f1ff" opacity="0.36"/>
-    <circle cx="86.5" cy="0.2" r="0.82" fill="#f4f1ff" opacity="0.65"/>
-    <circle cx="772.0" cy="43.7" r="1.18" fill="#f4f1ff" opacity="0.53"/>
-    <circle cx="1335.5" cy="507.6" r="0.91" fill="#f4f1ff" opacity="0.89"/>
-    <circle cx="970.8" cy="17.6" r="0.8" fill="#f4f1ff" opacity="0.42" class="twinkle" style="animation-duration:5.7s;animation-delay:-8.5s"/>
-    <circle cx="713.2" cy="173.1" r="0.58" fill="#f4f1ff" opacity="0.69"/>
-    <circle cx="243.9" cy="125.8" r="1.74" fill="#f4f1ff" opacity="0.77"/>
-    <circle cx="807.2" cy="422.4" r="0.67" fill="#f4f1ff" opacity="0.87"/>
-    <circle cx="1354.0" cy="455.0" r="1.4" fill="#f4f1ff" opacity="0.75"/>
-    <circle cx="652.8" cy="310.2" r="0.43" fill="#f4f1ff" opacity="0.67"/>
-    <circle cx="1211.9" cy="200.5" r="1.12" fill="#f4f1ff" opacity="0.35" class="twinkle" style="animation-duration:7.2s;animation-delay:-0.0s"/>
-  </svg>
-</div>
+  <!-- Sentinel element used by IntersectionObserver to detect scroll position -->
+  <div id="nav-sentinel" aria-hidden="true" style="position:absolute;top:80px;height:1px;width:1px;"></div>
 
+  <!-- ── Main content ───────────────────────────────── -->
+  <main id="main-content">
+
+<!-- ══════════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════ -->
+<section class="hero" aria-labelledby="hero-heading">
   <div class="container">
-    <p class="eyebrow">Travel guides</p>
-    <h1 id="page-heading">Calm, practical notes for traveling your way</h1>
-    <p class="lede">
-      Airports, flights, hotels, pacing, and sensory planning for neurodivergent adults and families,
-      written by an autistic, Fora certified travel advisor.
+    <div class="hero-grid">
+
+      <!-- Copy column -->
+      <div class="hero-copy">
+        <div class="hero-badge" aria-label="Specialty">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+          Travel planning for neurodivergent travelers
+        </div>
+
+        <h1 id="hero-heading">
+          Travel planned around how you actually move through the world.
+        </h1>
+
+        <p class="hero-subtitle">
+          I build flights, hotels, and transportation plans around your sensory needs,
+          pacing preferences, and comfort thresholds — so you spend less time decoding
+          airports and more time enjoying the trip.
+        </p>
+
+        <p class="hero-price">
+          Custom trip planning: <strong>$250 per trip</strong>
+          • flights, hotels, connections, and backup plans included
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://secure.foratravel.com/intake/sHRQWTXpeX" class="btn btn--primary btn--lg">Start Planning My Trip</a>
+          <a href="#how-it-works" class="btn btn--ghost btn--lg">How It Works</a>
+        </div>
+      </div>
+
+      <!-- Illustration column (hidden on mobile via CSS) -->
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="hero-illustration" viewBox="0 0 460 380" fill="none"
+             xmlns="http://www.w3.org/2000/svg" role="presentation">
+          <!-- Concentric rings suggesting calm, structured routing -->
+          <circle cx="230" cy="190" r="168" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+          <circle cx="230" cy="190" r="128" stroke="rgba(255,255,255,.05)" stroke-width="1"/>
+          <circle cx="230" cy="190" r="88"  stroke="rgba(255,255,255,.04)" stroke-width="1"/>
+
+          <!-- Flight arc (primary route) -->
+          <path d="M 62 312 C 110 220 190 110 388 148"
+                stroke="rgba(232,155,53,.65)" stroke-width="2.5"
+                stroke-dasharray="7 5" fill="none"/>
+
+          <!-- Origin pulse -->
+          <circle cx="62"  cy="312" r="16" fill="rgba(232,155,53,.12)"/>
+          <circle cx="62"  cy="312" r="9"  fill="rgba(232,155,53,.35)"/>
+          <circle cx="62"  cy="312" r="4.5" fill="#E89B35"/>
+
+          <!-- Destination pulse -->
+          <circle cx="388" cy="148" r="16" fill="rgba(255,255,255,.1)"/>
+          <circle cx="388" cy="148" r="9"  fill="rgba(255,255,255,.22)"/>
+          <circle cx="388" cy="148" r="4.5" fill="white"/>
+
+          <!-- Airplane body — positioned ~55% along the arc -->
+          <g transform="translate(248,154) rotate(-28)">
+            <!-- Fuselage -->
+            <rect x="-24" y="-5.5" width="48" height="11" rx="5.5" fill="white"/>
+            <!-- Left wing -->
+            <path d="M 2 -5.5 L 16 -24 L 20 -22 L 9 -5.5 Z" fill="rgba(255,255,255,.92)"/>
+            <!-- Right wing -->
+            <path d="M 2  5.5 L 16  24 L 20  22 L 9  5.5 Z" fill="rgba(255,255,255,.92)"/>
+            <!-- Left tail fin -->
+            <path d="M -20 -5.5 L -15 -14 L -11 -12 L -14 -5.5 Z" fill="rgba(255,255,255,.72)"/>
+            <!-- Right tail fin -->
+            <path d="M -20  5.5 L -15  14 L -11  12 L -14  5.5 Z" fill="rgba(255,255,255,.72)"/>
+            <!-- Windows -->
+            <circle cx="-3"  cy="0" r="2.5" fill="rgba(23,67,90,.7)"/>
+            <circle cx=" 5"  cy="0" r="2.5" fill="rgba(23,67,90,.7)"/>
+            <circle cx="13"  cy="0" r="2.5" fill="rgba(23,67,90,.7)"/>
+          </g>
+
+          <!-- Decorative stars -->
+          <circle cx="148" cy="88"  r="2.5" fill="rgba(255,255,255,.38)"/>
+          <circle cx="318" cy="68"  r="2"   fill="rgba(255,255,255,.28)"/>
+          <circle cx="408" cy="228" r="3"   fill="rgba(255,255,255,.32)"/>
+          <circle cx="98"  cy="202" r="2"   fill="rgba(255,255,255,.22)"/>
+          <circle cx="368" cy="308" r="2.5" fill="rgba(255,255,255,.28)"/>
+          <circle cx="198" cy="348" r="2"   fill="rgba(255,255,255,.18)"/>
+          <circle cx="428" cy="162" r="2"   fill="rgba(255,255,255,.24)"/>
+          <circle cx="48"  cy="132" r="2"   fill="rgba(255,255,255,.18)"/>
+
+          <!-- Halo around destination -->
+          <circle cx="388" cy="148" r="26"
+                  stroke="rgba(255,255,255,.12)" stroke-width="1" fill="none"/>
+        </svg>
+      </div>
+
+    </div><!-- /hero-grid -->
+
+    <!-- Credibility strip -->
+    <div class="hero-stats" role="list">
+      <div class="hero-stat" role="listitem">
+        <div class="hero-stat-value">Fora</div>
+        <div class="hero-stat-label">Certified<br>travel advisor</div>
+      </div>
+      <div class="hero-stat" role="listitem">
+        <div class="hero-stat-value">Free</div>
+        <div class="hero-stat-label">30-minute consultation,<br>zero commitment</div>
+      </div>
+      <div class="hero-stat" role="listitem">
+        <div class="hero-stat-value">1:1</div>
+        <div class="hero-stat-label">You work directly<br>with Chance</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     VALIDATION / PAIN POINT
+══════════════════════════════════════════════ -->
+<section class="validation section" id="why" aria-labelledby="validation-heading">
+  <div class="container">
+    <h2 id="validation-heading">
+      Because the hardest part of travel<br>
+      shouldn't be the transit.
+    </h2>
+
+    <p class="validation-body">
+      Travel should not require an exhausting 17-tab browser window just to figure out
+      which airport connection is manageable, which hotel is quiet, or which route keeps
+      your energy intact. A flight is never just a flight — it is the connection, the
+      airport, the hotel noise, the station layout, and what happens if plans change.
+      Standard booking sites do not account for sensory overload, time-blindness, or the
+      mental load of making a trip feel manageable.
     </p>
-    <nav aria-label="Topics">
-  <ul class="topics">
-    <li><a href="https://blog.travelwithchance.com/" aria-current="page">All guides</a></li>
-    <li><a href="https://blog.travelwithchance.com/category/destination-review.html">Destination Review<span class="count">1</span></a></li>
-    <li><a href="https://blog.travelwithchance.com/category/events.html">Events<span class="count">1</span></a></li>
-    <li><a href="https://blog.travelwithchance.com/category/travel-planning.html">Travel Planning<span class="count">1</span></a></li>
-    <li><a href="https://blog.travelwithchance.com/category/travel-tips.html">Travel Tips<span class="count">10</span></a></li>
-  </ul>
-</nav>
 
+    <blockquote class="pull-quote">
+      I handle the complicated parts of the journey so you don't have to keep solving
+      the same travel problems in real time.
+    </blockquote>
   </div>
 </section>
 
-<section class="posts" aria-label="All guides">
+
+<!-- ══════════════════════════════════════════════
+     WHO THIS IS FOR
+══════════════════════════════════════════════ -->
+<section class="section section--surface who-for" id="who-its-for" aria-labelledby="who-heading">
   <div class="container">
-    <ul class="post-grid">
-  <li class="featured">
-    <article class="post-card">
-      <div class="post-card-media">
-        <img src="/theme/blogimg/keeper-of-the-plains.jpg" alt="" loading="eager" decoding="async">
-      </div>
-      <div class="post-card-body">
-        <p class="post-card-meta">
-<span class="cat">Travel Planning</span> ·           <time datetime="2026-11-25T18:30:00-06:00">November 25, 2026</time>
-        </p>
-        <h2><a href="https://blog.travelwithchance.com/cheapest-way-from-wichita-to-kansas-city-for-christmas.html">Cheapest way from Wichita to Kansas City for Christmas?</a></h2>
-        <p>Compare bus, Amtrak via Newton, driving and flights for Christmas 2026. Use a full-cost worksheet and check overnight return dates before booking.</p>
-      </div>
-    </article>
-  </li>
-  <li>
-    <article class="post-card">
-      <div class="post-card-media">
-        <img src="/theme/blogimg/love_for_autism_2026_poster.webp" alt="" loading="lazy" decoding="async">
-      </div>
-      <div class="post-card-body">
-        <p class="post-card-meta">
-<span class="cat">Events</span> ·           <time datetime="2026-09-27T13:30:00-05:00">September 27, 2026</time>
-        </p>
-        <h2><a href="https://blog.travelwithchance.com/2026-love-for-autism-fundraiser.html">2026 Love for Autism Fundraiser</a></h2>
-        <p>The Travel with Chance team was at Love for Autism, presented by Ryker’s Foundation for Autism Awareness. Next up: Plant-O-Ween in Kechi on October 10.</p>
-      </div>
-    </article>
-  </li>
-  <li>
-    <article class="post-card">
-      <div class="post-card-media">
-        <img src="/theme/blogimg/factoring-in-severe-ww-into-travel-plans.webp" alt="" loading="lazy" decoding="async">
-      </div>
-      <div class="post-card-body">
-        <p class="post-card-meta">
-<span class="cat">Travel Tips</span> ·           <time datetime="2026-09-12T13:30:00-05:00">September 12, 2026</time>
-        </p>
-        <h2><a href="https://blog.travelwithchance.com/factoring-winter-weather-into-neurodiverse-travel-plans.html">Factoring Winter Weather into Neurodiverse Travel Plans</a></h2>
-        <p>Severe winter weather poses major risks for neurodivergent travelers, requiring proactive planning and reliable communication to avoid high-stress...</p>
-      </div>
-    </article>
-  </li>
-  <li>
-    <article class="post-card">
-      <div class="post-card-media">
-        <img src="/theme/blogimg/managing-hidden-disabilities-family.webp" alt="" loading="lazy" decoding="async">
-      </div>
-      <div class="post-card-body">
-        <p class="post-card-meta">
-<span class="cat">Travel Tips</span> ·           <time datetime="2026-08-09T14:55:00-05:00">August 9, 2026</time>
-        </p>
-        <h2><a href="https://blog.travelwithchance.com/managing-hidden-disabilities-for-you-and-your-child-while-traveling.html">Managing Hidden Disabilities For You and Your Child While Traveling</a></h2>
-        <p>Traveling with a hidden illness or sensory needs alongside a neurodivergent child requires careful spoon management, realistic expectations, and intentional...</p>
-      </div>
-    </article>
-  </li>
-  <li>
-    <article class="post-card">
-      <div class="post-card-media">
-        <img src="/theme/blogimg/coping-wth-overstimulation-during-travel.webp" alt="" loading="lazy" decoding="async">
-      </div>
-      <div class="post-card-body">
-        <p class="post-card-meta">
-<span class="cat">Travel Tips</span> ·           <time datetime="2026-08-09T14:22:00-05:00">August 9, 2026</time>
-        </p>
-        <h2><a href="https://blog.travelwithchance.com/coping-with-overstimulation-during-travel.html">Coping with Overstimulation During Travel</a></h2>
-        <p>Managing sensory overstimulation during travel requires a combination of portable tools and proactive accommodation strategies. Travelers can mitigate...</p>
-      </div>
-    </article>
-  </li>
-  <li>
-    <article class="post-card">
-      <div class="post-card-media">
-        <img src="/theme/blogimg/pacing-yourself-during-travel.webp" alt="" loading="lazy" decoding="async">
-      </div>
-      <div class="post-card-body">
-        <p class="post-card-meta">
-<span class="cat">Travel Tips</span> ·           <time datetime="2026-08-09T12:45:00-05:00">August 9, 2026</time>
-        </p>
-        <h2><a href="https://blog.travelwithchance.com/pacing-yourself-during-travel-tips-and-strategies.html">Pacing Yourself During Travel: Tips and Strategies</a></h2>
-        <p>Pacing yourself during travel is essential for managing energy and avoiding exhaustion when living with a hidden illness. Practical strategies include...</p>
-      </div>
-    </article>
-  </li>
-  <li>
-    <article class="post-card">
-      <div class="post-card-media">
-        <img src="/theme/blogimg/trains-planes-automobiles.webp" alt="" loading="lazy" decoding="async">
-      </div>
-      <div class="post-card-body">
-        <p class="post-card-meta">
-<span class="cat">Travel Tips</span> ·           <time datetime="2026-08-04T22:00:00-05:00">August 4, 2026</time>
-        </p>
-        <h2><a href="https://blog.travelwithchance.com/trains-planes-and-automobiles-pros-and-cons-for-high-functioning-autistics.html">Trains, Planes, and Automobiles: Pros and Cons for Autistic Travelers</a></h2>
-        <p>Navigating travel as an autistic individual involves weighing sensory triggers and logistical trade-offs across cars, planes, and trains. While cars are...</p>
-      </div>
-    </article>
-  </li>
-  <li>
-    <article class="post-card">
-      <div class="post-card-media">
-        <img src="/theme/blogimg/dining-while-traveling.webp" alt="" loading="lazy" decoding="async">
-      </div>
-      <div class="post-card-body">
-        <p class="post-card-meta">
-<span class="cat">Travel Tips</span> ·           <time datetime="2026-08-03T00:00:00-05:00">August 3, 2026</time>
-        </p>
-        <h2><a href="https://blog.travelwithchance.com/eating-food-while-travelling-issues-that-autistics-face.html">Eating Food While Travelling: Issues That Autistics Face</a></h2>
-        <p>Autistic travelers often face significant sensory issues with food, such as texture sensitivities and unfamiliar local options, which can disrupt daily...</p>
-      </div>
-    </article>
-  </li>
-  <li>
-    <article class="post-card">
-      <div class="post-card-media">
-        <img src="/theme/blogimg/Alcatraz_East_Building.webp" alt="" loading="lazy" decoding="async">
-      </div>
-      <div class="post-card-body">
-        <p class="post-card-meta">
-<span class="cat">Destination Review</span> ·           <time datetime="2026-08-02T07:00:00-05:00">August 2, 2026</time>
-        </p>
-        <h2><a href="https://blog.travelwithchance.com/destination-overview-alcatraz-east-crime-museum-pigeon-forge-tn.html">Destination Overview: Alcatraz East Crime Museum (Pigeon Forge, TN)</a></h2>
-        <p>Calm, low-stimulation atmosphere with spacious walkways, flexible pacing, and easy early exits.</p>
-      </div>
-    </article>
-  </li>
-  <li>
-    <article class="post-card">
-      <div class="post-card-media">
-        <img src="/theme/blogimg/boy-with-plane.webp" alt="" loading="lazy" decoding="async">
-      </div>
-      <div class="post-card-body">
-        <p class="post-card-meta">
-<span class="cat">Travel Tips</span> ·           <time datetime="2026-08-01T19:30:00-05:00">August 1, 2026</time>
-        </p>
-        <h2><a href="https://blog.travelwithchance.com/flying-with-young-level-3-autistic-kiddos-proven-success-strategies.html">Flying with Young, Level 3 Autistic Kiddos: Proven Success Strategies</a></h2>
-        <p>A practical roadmap for helping Level 3 autistic children fly with less stress, using social stories, sensory supports, and pre-flight preparation.</p>
-      </div>
-    </article>
-  </li>
-  <li>
-    <article class="post-card">
-      <div class="post-card-media">
-        <img src="/theme/blogimg/family-reviewing-travel-insurance-papers-at-home.webp" alt="" loading="lazy" decoding="async">
-      </div>
-      <div class="post-card-body">
-        <p class="post-card-meta">
-<span class="cat">Travel Tips</span> ·           <time datetime="2026-07-26T05:19:00-05:00">July 26, 2026</time>
-        </p>
-        <h2><a href="https://blog.travelwithchance.com/travel-insurance-for-autism-what-families-must-know.html">Travel Insurance for Autism: What Families Must Know</a></h2>
-        <p>Understand that travel insurance is a medical safety net, not a sensory accommodation plan, and learn what to disclose and prioritize before you buy.</p>
-      </div>
-    </article>
-  </li>
-  <li>
-    <article class="post-card">
-      <div class="post-card-media">
-        <img src="/theme/blogimg/traveler-photographing-medication-labels-at-home.webp" alt="" loading="lazy" decoding="async">
-      </div>
-      <div class="post-card-body">
-        <p class="post-card-meta">
-<span class="cat">Travel Tips</span> ·           <time datetime="2026-07-23T21:30:00-05:00">July 23, 2026</time>
-        </p>
-        <h2><a href="https://blog.travelwithchance.com/flying-with-medication-a-low-stress-guide-for-neurodivergent-travelers.html">Flying with Medication: A Low-Stress Guide for Neurodivergent Travelers</a></h2>
-        <p>This guide shows how to carry prescription and over-the-counter medications safely through security with clear labeling, documentation, and TSA communication.</p>
-      </div>
-    </article>
-  </li>
-  <li>
-    <article class="post-card">
-      <div class="post-card-media">
-        <img src="/theme/blogimg/neurodivergent-traveler-relaxing-in-quiet-airport-lounge-corner.webp" alt="" loading="lazy" decoding="async">
-      </div>
-      <div class="post-card-body">
-        <p class="post-card-meta">
-<span class="cat">Travel Tips</span> ·           <time datetime="2026-07-23T21:23:00-05:00">July 23, 2026</time>
-        </p>
-        <h2><a href="https://blog.travelwithchance.com/airport-lounge-access-for-neurodivergent-travelers.html">Airport Lounge Access for Neurodivergent Travelers</a></h2>
-        <p>Learn how to secure low-sensory lounge access before you reach the airport using advance enrollment, TSA Cares, and backup quiet-space options.</p>
-      </div>
-    </article>
-  </li>
-</ul>
+    <div class="section-header">
+      <span class="section-label">Who This Is For</span>
+      <h2 id="who-heading">Built for travelers who need more certainty</h2>
+    </div>
 
+    <ul class="who-list">
+      <li>
+        <span class="feature-check" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1.5 6 4.5 9 10.5 3"/>
+          </svg>
+        </span>
+        <span>Autistic and ADHD adults who want the logistics decided before travel day</span>
+      </li>
+      <li>
+        <span class="feature-check" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1.5 6 4.5 9 10.5 3"/>
+          </svg>
+        </span>
+        <span>Parents and caregivers traveling with a neurodivergent child</span>
+      </li>
+      <li>
+        <span class="feature-check" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1.5 6 4.5 9 10.5 3"/>
+          </svg>
+        </span>
+        <span>Anyone who gets overwhelmed by unfamiliar airports, stations, or tight connections</span>
+      </li>
+      <li>
+        <span class="feature-check" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1.5 6 4.5 9 10.5 3"/>
+          </svg>
+        </span>
+        <span>Travelers who need a quiet room, a predictable schedule, and room to rest</span>
+      </li>
+      <li>
+        <span class="feature-check" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1.5 6 4.5 9 10.5 3"/>
+          </svg>
+        </span>
+        <span>People managing a hidden illness or limited energy on the road</span>
+      </li>
+      <li>
+        <span class="feature-check" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1.5 6 4.5 9 10.5 3"/>
+          </svg>
+        </span>
+        <span>Anyone who wants a backup plan ready before something goes wrong</span>
+      </li>
+    </ul>
   </div>
 </section>
-  </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <p class="footer-brand">Travel with Chance</p>
+
+<!-- ══════════════════════════════════════════════
+     CORE SERVICES
+══════════════════════════════════════════════ -->
+<section class="section section--alt" id="services" aria-labelledby="services-heading">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-label">What I Handle</span>
+      <h2 id="services-heading">The planning work that makes travel feel manageable again</h2>
+      <p>
+        Instead of sending you down a rabbit hole of hotel comparisons, layover tradeoffs,
+        and station confusion, I handle the parts that are most stressful and least predictable.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- Service 1: Practical routing -->
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17.8 19.2L16 11l3.5-3.5C21 6 21 4 19 4c-1 0-1.5.5-3.5 2.5L8 8 .8 6.2c-.5-.2-.8-.7-.6-1.2l.7-1.4c.2-.5.7-.8 1.2-.6L4.5 4 11 7l4-4c.4-.4.9-.6 1.5-.6 1.1 0 2 .9 2 2 0 .6-.2 1.1-.6 1.5L14 10l3.2 6.4c.2.5-.1 1-.6 1.2l-1.4.7c-.5.2-1-.1-1.2-.6"/>
+          </svg>
+        </div>
+        <h3>Flights, trains, and connection strategy</h3>
+        <p>
+          I choose routes around your actual needs — not just the cheapest fare. That means
+          better layovers, quieter airports, manageable transfers, and less decision fatigue.
+        </p>
+      </article>
+
+      <!-- Service 2: Quiet, practical stay selection -->
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"/>
+            <path d="M2 14h20"/>
+            <path d="M7 14v6"/>
+            <path d="M17 14v6"/>
+            <path d="M5 10V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v4"/>
+            <path d="M13 10V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v4"/>
+          </svg>
+        </div>
+        <h3>Quiet, practical accommodations</h3>
+        <p>
+          I look for rooms away from elevators, ice machines, noisy traffic, and overstimulating
+          layouts. I also request specific room details before you arrive so the stay starts calmer.
+        </p>
+      </article>
+
+      <!-- Service 3: Visual wayfinding -->
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+               stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/>
+            <line x1="9"  y1="3"  x2="9"  y2="18"/>
+            <line x1="15" y1="6"  x2="15" y2="21"/>
+          </svg>
+        </div>
+        <h3>Airport and station walkthroughs</h3>
+        <p>
+          You receive clear, visual instructions for what to do, where to go, and what to expect
+          at the exact airport or station you're using so there are fewer surprises on travel day.
+        </p>
+      </article>
+
+      <!-- Service 4: Real-time disruption mitigation -->
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <polyline points="9 12 11 14 15 10"/>
+          </svg>
+        </div>
+        <h3>Backup plans when travel shifts</h3>
+        <p>
+          If a delay, cancellation, or gate change happens, I monitor and reroute quickly so you
+          are not standing in line at customer service while overwhelmed and exhausted.
+        </p>
+      </article>
+
+    </div><!-- /services-grid -->
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     HOW IT WORKS
+══════════════════════════════════════════════ -->
+<section class="section section--surface" id="how-it-works" aria-labelledby="how-heading">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-label">The Process</span>
+      <h2 id="how-heading">Your Trip, Engineered for Calm</h2>
+      <p>
+        Three deliberate steps, no hidden complexity. I do the heavy cognitive lifting
+        so you arrive rested, oriented, and ready.
+      </p>
+    </div>
+
+    <div class="steps">
+
+      <div class="step">
+        <div class="step-number" aria-hidden="true">1</div>
+        <div class="step-body">
+          <h3>The Sensory &amp; Travel Profile</h3>
           <p>
-            Travel planning for neurodivergent adults and families, from Wichita, Kansas.
-            Calm, predictable trips from the front door to the hotel room.
+            Together we map your unique needs: noise and light sensitivity, layover preferences,
+            time-blindness buffer requirements, and specific hotel room specifications.
           </p>
         </div>
-        <div>
-          <h2>The site</h2>
-          <ul>
-            <li><a href="https://www.travelwithchance.com/plan">Plan a trip</a></li>
-            <li><a href="https://www.travelwithchance.com/pricing">Pricing and fee waivers</a></li>
-            <li><a href="https://www.travelwithchance.com/about">About Chance</a></li>
-            <li><a href="https://blog.travelwithchance.com/">Travel guides</a></li>
-            <li><a href="https://www.travelwithchance.com/privacy">Privacy</a></li>
-          </ul>
-        </div>
-        <div>
-          <h2>Get in touch</h2>
-          <ul>
-            <li><a href="mailto:chance.callahan@fora.travel">Email</a></li>
-            <li><a href="https://www.facebook.com/travelwithchancec" rel="me noopener">Facebook</a></li>
-            <li><a href="https://www.instagram.com/travelwithchancec" rel="me noopener">Instagram</a></li>
-            <li><a href="https://www.tiktok.com/@travelwithchancec" rel="me noopener">TikTok</a></li>
-            <li><a href="https://bsky.app/profile/travelwithchance.com" rel="me noopener">Bluesky</a></li>
-          </ul>
+      </div>
+
+      <div class="step">
+        <div class="step-number" aria-hidden="true">2</div>
+        <div class="step-body">
+          <h3>The Low-Friction Itinerary</h3>
+          <p>
+            I book your flights, trains, and stays — layered with clear visual guides,
+            station maps, and accessibility pre-approvals built in from the start.
+          </p>
         </div>
       </div>
-      <div class="footer-bottom">
-        <span>&copy; 2026 Travel with Chance. Designed with neurodivergent travelers in mind.</span>
-        <a class="fora-badge" href="https://www.foratravel.com/advisor/chance-callahan" rel="noopener">
-          <img src="https://blog.travelwithchance.com/theme/fora-certified.svg" alt="Fora Certified Travel Advisor" width="180" height="36">
+
+      <div class="step">
+        <div class="step-number" aria-hidden="true">3</div>
+        <div class="step-body">
+          <h3>Seamless Travel &amp; Live Backup</h3>
+          <p>
+            You travel with confidence. If an unexpected delay or gate change occurs,
+            I handle rerouting and notifications in real time — no airport lines, no panic.
+          </p>
+        </div>
+      </div>
+
+    </div><!-- /steps -->
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     MEET CHANCE
+══════════════════════════════════════════════ -->
+<section class="section" id="about" aria-labelledby="about-heading">
+  <div class="container about-grid">
+
+    <img class="about-photo" src="https://www.travelwithchance.com/theme/chance.webp"
+         alt="Chance Callahan smiling in front of the Golden Gate Bridge on a foggy day"
+         width="900" height="834" loading="lazy">
+
+    <div class="about-copy">
+      <span class="section-label">Your Travel Advisor</span>
+      <h2 id="about-heading">Hi, I'm Chance.</h2>
+      <p>
+        I grew up here in Wichita, but spent the past decade living all over the country.
+        During that time, I discovered one of my true passions is traveling and exploring new places.
+        Now that I'm settled back in town, I want to put those experiences to good use and help
+        others make amazing memories of their own.
+      </p>
+      <p>
+        I'm autistic myself, so the planning I do comes from lived experience: I know what a loud
+        hotel room or a rushed connection actually costs.
+      </p>
+      <div class="about-actions">
+        <a href="https://www.travelwithchance.com/pages/about-chance.html" class="btn btn--outline">More about me</a>
+        <a href="https://www.foratravel.com/advisor/chance-callahan" target="_blank" rel="noopener noreferrer"
+           aria-label="Chance Callahan's Fora Travel advisor profile">
+          <img src="https://www.travelwithchance.com/theme/fora-certified.svg" alt="Fora Certified Travel Advisor" width="180" height="36">
         </a>
       </div>
     </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     PRICING
+══════════════════════════════════════════════ -->
+<section class="section section--alt" id="pricing" aria-labelledby="pricing-heading">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-label">Choose Your Level of Help</span>
+      <h2 id="pricing-heading">Two ways I can support your trip</h2>
+      <p>
+        Whether you want a little guidance or a fully personalized itinerary, the goal is the same:
+        fewer decisions, less overwhelm, and more confidence before you travel.
+      </p>
+    </div>
+
+    <div class="pricing-grid">
+
+      <!-- Tier 1: Basic Services -->
+      <div class="pricing-card">
+        <p class="pricing-tier">Option 1</p>
+        <h3>Booking Assistance</h3>
+        <p class="pricing-desc">
+          A lighter-touch option for travelers who want help finding and booking travel that fits their needs.
+        </p>
+
+        <ul class="pricing-features" aria-label="Booking assistance features">
+          <li class="pricing-feature">
+            <span class="feature-check" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="1.5 6 4.5 9 10.5 3"/>
+              </svg>
+            </span>
+            <span>Flight, rail, and hotel recommendations</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="feature-check" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="1.5 6 4.5 9 10.5 3"/>
+              </svg>
+            </span>
+            <span>Basic accessibility and sensory-fit guidance</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="feature-check" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="1.5 6 4.5 9 10.5 3"/>
+              </svg>
+            </span>
+            <span>Support choosing a manageable trip setup</span>
+          </li>
+        </ul>
+
+        <div class="pricing-cta">
+          <a href="https://secure.foratravel.com/intake/sHRQWTXpeX" class="btn btn--outline btn--lg btn--block">
+            Included with your booking
+          </a>
+        </div>
+      </div>
+
+      <!-- Tier 2: End-to-End Concierge -->
+      <div class="pricing-card pricing-card--featured">
+        <div class="pricing-badge">Most Popular</div>
+        <p class="pricing-tier">Option 2</p>
+        <h3>Custom Trip Planning</h3>
+        <p class="pricing-desc">
+          A fully personalized plan built around your travel needs, comfort thresholds, and backup strategy.
+        </p>
+
+        <ul class="pricing-features" aria-label="Custom trip planning features">
+          <li class="pricing-feature">
+            <span class="feature-check" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="1.5 6 4.5 9 10.5 3"/>
+              </svg>
+            </span>
+            <span>Routing based on calm, comfort, and connection quality</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="feature-check" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="1.5 6 4.5 9 10.5 3"/>
+              </svg>
+            </span>
+            <span>Quiet-hotel selection and room requests</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="feature-check" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="1.5 6 4.5 9 10.5 3"/>
+              </svg>
+            </span>
+            <span>Visual airport and station guidance</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="feature-check" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="1.5 6 4.5 9 10.5 3"/>
+              </svg>
+            </span>
+            <span>Disruption monitoring and rerouting support</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="feature-check" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="1.5 6 4.5 9 10.5 3"/>
+              </svg>
+            </span>
+            <span>One clear plan for the entire trip</span>
+          </li>
+        </ul>
+
+        <div class="pricing-cta">
+          <a href="https://secure.foratravel.com/intake/sHRQWTXpeX" class="btn btn--secondary btn--lg btn--block">
+            $250 custom trip-planning fee
+          </a>
+        </div>
+      </div>
+
+    </div><!-- /pricing-grid -->
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     FAQ
+══════════════════════════════════════════════ -->
+<section class="section" id="faq" aria-labelledby="faq-heading">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-label">Common Questions</span>
+      <h2 id="faq-heading">Pricing and booking, answered plainly</h2>
+    </div>
+
+    <dl class="faq-list">
+      <div class="faq-item">
+        <dt>Is the $250 fee per person or per trip?</dt>
+        <dd>Per trip. For groups of more than three people who need services, the fee is also charged for each person beyond the third.</dd>
+      </div>
+      <div class="faq-item">
+        <dt>How is Booking Assistance free?</dt>
+        <dd>The no-fee option is paid for by commissions from travel partners such as hotels and airlines, so there is no planning fee for you.</dd>
+      </div>
+      <div class="faq-item">
+        <dt>What is your refund policy?</dt>
+        <dd>All sales of the planning fee are final once services have been fully rendered, as determined by Travel with Chance. Individual partners, such as airlines and hotels, may have their own refund policies. Ask me or the partner, and I will let you know what applies to your booking.</dd>
+      </div>
+      <div class="faq-item">
+        <dt>What happens in the free consultation?</dt>
+        <dd>It is a 30-minute conversation about where you want to go, what you need, and which option fits your trip. There is zero commitment.</dd>
+      </div>
+      <div class="faq-item">
+        <dt>Do I have to talk on a call?</dt>
+        <dd>No. If you would rather not talk on a call, email me and we can work in writing.</dd>
+      </div>
+    </dl>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     LATEST GUIDES
+══════════════════════════════════════════════ -->
+<section class="section section--surface" id="guides" aria-labelledby="guides-heading">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-label">From the Blog</span>
+      <h2 id="guides-heading">Latest travel guides</h2>
+    </div>
+
+    <div class="articles-grid">
+      <article class="article-card">
+        <div class="article-card-body">
+          <p class="article-card-meta">November 25, 2026</p>
+          <h3><a href="https://www.travelwithchance.com/cheapest-way-from-wichita-to-kansas-city-for-christmas.html">Cheapest way from Wichita to Kansas City for Christmas?</a></h3>
+          <p>Compare bus, Amtrak via Newton, driving and flights for Christmas 2026. Use a full-cost worksheet and check overnight return dates before booking.</p>
+        </div>
+      </article>
+      <article class="article-card">
+        <div class="article-card-body">
+          <p class="article-card-meta">September 27, 2026</p>
+          <h3><a href="https://www.travelwithchance.com/2026-love-for-autism-fundraiser.html">2026 Love for Autism Fundraiser</a></h3>
+          <p>The Travel with Chance team was at Love for Autism, presented by Ryker’s Foundation for Autism Awareness. Next up: Plant-O-Ween in Kechi on October 10.</p>
+        </div>
+      </article>
+      <article class="article-card">
+        <div class="article-card-body">
+          <p class="article-card-meta">September 12, 2026</p>
+          <h3><a href="https://www.travelwithchance.com/factoring-winter-weather-into-neurodiverse-travel-plans.html">Factoring Winter Weather into Neurodiverse Travel Plans</a></h3>
+          <p>Severe winter weather poses major risks for neurodivergent travelers, requiring proactive planning and reliable communication to avoid high-stress...</p>
+        </div>
+      </article>
+    </div>
+
+    <p class="section-more">
+      <a href="https://www.travelwithchance.com/blog.html" class="btn btn--outline">See all guides</a>
+    </p>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     FINAL CTA
+══════════════════════════════════════════════ -->
+<section class="final-cta" id="consultation" aria-labelledby="cta-heading">
+  <div class="container">
+
+    <h2 id="cta-heading">
+      Ready for a trip without the travel fatigue?
+    </h2>
+    <p>
+      Let's build a flight, train, and hotel itinerary tailored to how your mind works best.
+      Your free planning consultation is 30 minutes, zero commitment.
+    </p>
+
+    <a href="https://secure.foratravel.com/intake/sHRQWTXpeX"
+       class="btn btn--primary btn--lg">
+      Schedule Your Free Consultation
+    </a>
+
+    <p class="cta-alt">Prefer not to talk on a call? <a href="mailto:chance.callahan@fora.travel">Email me instead</a>.</p>
+
+  </div>
+</section>
+
+  </main>
+  <!-- ── /Main content ──────────────────────────────── -->
+
+  <!-- ── Footer ─────────────────────────────────────── -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Brand column -->
+        <div>
+          <a href="https://www.travelwithchance.com/" class="footer-logo" aria-label="Travel with Chance home">
+            <span aria-hidden="true">✈</span>
+            Travel with Chance
+          </a>
+          <p class="footer-tagline">
+            Travel planning for neurodivergent adults and families.
+            Calm, predictable journeys from departure to arrival.
+          </p>
+        </div>
+
+        <!-- Nav column -->
+        <nav class="footer-col" aria-label="Footer navigation">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="https://www.travelwithchance.com/#how-it-works">How It Works</a></li>
+            <li><a href="https://www.travelwithchance.com/#services">Services</a></li>
+            <li><a href="https://www.travelwithchance.com/#pricing">Pricing</a></li>
+            <li><a href="https://www.travelwithchance.com/blog.html">Blog</a></li>
+                <li><a href="https://www.travelwithchance.com/pages/about-chance.html">About Chance</a></li>
+                <li><a href="https://www.travelwithchance.com/pages/privacy.html">Privacy Policy</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact column -->
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <ul>
+              <li><a href="mailto:chance.callahan@fora.travel">Email</a></li>
+              <li><a href="https://www.facebook.com/travelwithchancec" rel="me noopener">Facebook</a></li>
+              <li><a href="https://www.instagram.com/travelwithchancec" rel="me noopener">Instagram</a></li>
+              <li><a href="https://www.tiktok.com/@travelwithchancec" rel="me noopener">TikTok</a></li>
+              <li><a href="https://bsky.app/profile/travelwithchance.com" rel="me noopener">Bluesky</a></li>
+            <li><a href="https://www.travelwithchance.com/#consultation">Free Planning Consultation</a></li>
+          </ul>
+        </div>
+
+      </div><!-- /footer-grid -->
+
+      <div class="footer-bottom">
+        <div>
+          <span>&copy; 2026 Travel with Chance. All rights reserved.</span>
+          <span>Designed with neurodivergent travelers in mind.</span>
+        </div>
+        <div class="footer-badge">
+          <a href="https://www.foratravel.com/advisor/chance-callahan" 
+             target="_blank" 
+             rel="noopener noreferrer"
+             aria-label="FORA Travel Advisor - Chance Callahan">
+            <img src="https://www.travelwithchance.com/theme/fora-certified.svg" 
+                 alt="FORA Certified Travel Advisor" 
+                 width="280" 
+                 height="auto">
+          </a>
+        </div>
+      </div>
+
+    </div>
   </footer>
+  <!-- ── /Footer ──────────────────────────────────────── -->
 
   <script>
+    // ── Mobile navigation toggle ───────────────────────
     (function () {
-      var toggle = document.getElementById('menu-toggle');
-      var nav = document.getElementById('site-nav');
-      if (toggle && nav) {
-        var set = function (open) {
-          nav.classList.toggle('open', open);
-          toggle.setAttribute('aria-expanded', String(open));
-        };
-        toggle.addEventListener('click', function () { set(!nav.classList.contains('open')); });
-        document.addEventListener('keydown', function (e) {
-          if (e.key === 'Escape' && nav.classList.contains('open')) {
-            set(false);
-            toggle.focus();
-          }
+      var toggle = document.getElementById('nav-toggle');
+      var links  = document.getElementById('nav-links');
+      if (!toggle || !links) return;
+
+      toggle.addEventListener('click', function () {
+        var open = links.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggle.setAttribute('aria-label',    open ? 'Close navigation menu' : 'Open navigation menu');
+      });
+
+      // Close when any nav link is activated
+      links.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          links.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.setAttribute('aria-label', 'Open navigation menu');
         });
-      }
-      var header = document.getElementById('site-header');
-      var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
-      window.addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
+      });
+
+      // Close when focus leaves the nav entirely
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && links.classList.contains('is-open')) {
+          links.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.focus();
+        }
+      });
+    }());
+
+    // ── Sticky nav background on scroll ───────────────
+    (function () {
+      var nav      = document.getElementById('site-nav');
+      var sentinel = document.getElementById('nav-sentinel');
+      if (!nav || !sentinel || !window.IntersectionObserver) return;
+
+      new IntersectionObserver(function (entries) {
+        nav.classList.toggle('is-scrolled', !entries[0].isIntersecting);
+      }, { threshold: 0 }).observe(sentinel);
     }());
   </script>
+
+
 </body>
 </html>
