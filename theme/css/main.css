@@ -3,37 +3,39 @@
    footer match the main site's src/styles/global.css, so keep the two in step.
    Every text color is at WCAG AA contrast or better. */
 
-/* ── Fonts: served from this site, not from Google ── */
+/* ── Fonts: served from this site, not from Google ──
+   Atkinson Hyperlegible Next (Braille Institute): letterforms designed to stay distinct for
+   low-vision and dyslexic readers. Upright and italic, weights 200-800. */
 @font-face {
-  font-family: 'Fraunces Variable';
+  font-family: 'Atkinson Hyperlegible Next Variable';
   font-style: normal;
   font-display: swap;
-  font-weight: 100 900;
-  src: url(../fonts/fraunces-latin-ext-wght-normal.woff2) format('woff2-variations');
+  font-weight: 200 800;
+  src: url(../fonts/atkinson-hyperlegible-next-latin-ext-wght-normal.woff2) format('woff2-variations');
   unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
 }
 @font-face {
-  font-family: 'Fraunces Variable';
+  font-family: 'Atkinson Hyperlegible Next Variable';
   font-style: normal;
   font-display: swap;
-  font-weight: 100 900;
-  src: url(../fonts/fraunces-latin-wght-normal.woff2) format('woff2-variations');
+  font-weight: 200 800;
+  src: url(../fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2) format('woff2-variations');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 @font-face {
-  font-family: 'Inter Variable';
-  font-style: normal;
+  font-family: 'Atkinson Hyperlegible Next Variable';
+  font-style: italic;
   font-display: swap;
-  font-weight: 100 900;
-  src: url(../fonts/inter-latin-ext-wght-normal.woff2) format('woff2-variations');
+  font-weight: 200 800;
+  src: url(../fonts/atkinson-hyperlegible-next-latin-ext-wght-italic.woff2) format('woff2-variations');
   unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
 }
 @font-face {
-  font-family: 'Inter Variable';
-  font-style: normal;
+  font-family: 'Atkinson Hyperlegible Next Variable';
+  font-style: italic;
   font-display: swap;
-  font-weight: 100 900;
-  src: url(../fonts/inter-latin-wght-normal.woff2) format('woff2-variations');
+  font-weight: 200 800;
+  src: url(../fonts/atkinson-hyperlegible-next-latin-wght-italic.woff2) format('woff2-variations');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -58,8 +60,8 @@
   --focus: #a9d8ce;
 
   /* Type */
-  --serif: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
-  --sans: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Atkinson Hyperlegible Next Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-heading: var(--font-body);
 
   /* Shape */
   --radius: 14px;
@@ -98,7 +100,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--sans);
+  font-family: var(--font-body);
   font-size: 1.0625rem;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -108,10 +110,9 @@ h1,
 h2,
 h3,
 h4 {
-  font-family: var(--serif);
+  font-family: var(--font-heading);
   font-weight: 560;
   line-height: 1.2;
-  letter-spacing: -0.01em;
   margin: 0 0 0.5em;
 }
 
@@ -160,7 +161,7 @@ img { max-width: 100%; height: auto; }
 
 .eyebrow {
   display: inline-block;
-  font: 600 0.8125rem/1 var(--sans);
+  font: 600 0.8125rem/1 var(--font-body);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--clay);
@@ -180,7 +181,7 @@ img { max-width: 100%; height: auto; }
   padding: 0.7rem 1.4rem;
   border-radius: 999px;
   border: 2px solid transparent;
-  font: 600 1rem/1.2 var(--sans);
+  font: 600 1rem/1.2 var(--font-body);
   text-decoration: none;
   cursor: pointer;
   transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
@@ -206,12 +207,12 @@ img { max-width: 100%; height: auto; }
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  font: 600 1.2rem/1 var(--serif);
+  font: 600 1.2rem/1 var(--font-heading);
   color: var(--ink);
   text-decoration: none;
 }
 .brand img { width: 34px; height: 34px; }
-.brand-sub { font: 500 0.95rem/1 var(--sans); color: var(--ink-soft); }
+.brand-sub { font: 500 0.95rem/1 var(--font-body); color: var(--ink-soft); }
 .nav { display: flex; align-items: center; gap: 0.25rem; }
 .nav a:not(.btn) {
   padding: 0.5rem 0.8rem;
@@ -237,7 +238,7 @@ img { max-width: 100%; height: auto; }
     border-radius: 999px;
     background: var(--card);
     color: var(--ink);
-    font: 600 0.95rem var(--sans);
+    font: 600 0.95rem var(--font-body);
     cursor: pointer;
   }
   .nav {
@@ -415,7 +416,7 @@ img { max-width: 100%; height: auto; }
 }
 .summary-card p { margin: 0; }
 .summary-card .label {
-  font: 600 0.8125rem/1 var(--sans);
+  font: 600 0.8125rem/1 var(--font-body);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--amber);
@@ -525,9 +526,9 @@ img { max-width: 100%; height: auto; }
 .site-footer a { color: #f1e8dc; }
 .site-footer a:hover { color: #fff; }
 .footer-grid { display: grid; gap: 2rem; grid-template-columns: 2fr 1fr 1fr; }
-.footer-grid h2 { font: 600 0.8rem/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: #cbbfae; margin-bottom: 1rem; }
+.footer-grid h2 { font: 600 0.8rem/1 var(--font-body); letter-spacing: 0.08em; text-transform: uppercase; color: #cbbfae; margin-bottom: 1rem; }
 .footer-grid ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
-.footer-brand { font: 600 1.3rem var(--serif); color: #fff; margin-bottom: 0.6rem; }
+.footer-brand { font: 600 1.3rem var(--font-heading); color: #fff; margin-bottom: 0.6rem; }
 .footer-bottom {
   margin-top: 2.5rem;
   padding-top: 1.5rem;
