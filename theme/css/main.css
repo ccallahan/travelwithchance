@@ -277,11 +277,58 @@ img { max-width: 100%; height: auto; }
     radial-gradient(40rem 26rem at 88% -10%, rgb(110 120 210 / 18%), transparent 70%),
     linear-gradient(180deg, #050814 0%, #0a1026 60%, #121a33 100%);
 }
-.sky svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.sky > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .twinkle { animation: twinkle ease-in-out infinite alternate; }
 @keyframes twinkle {
   from { opacity: 0.15; }
   to { opacity: 1; }
+}
+
+/* A tiny plane now and then (same as the main site's NightSky.astro). */
+.plane {
+  position: absolute;
+  left: 0;
+  display: flex;
+  align-items: center;
+  opacity: 0;
+  animation: fly-ltr var(--dur) linear var(--delay) infinite;
+}
+.plane.rtl { animation-name: fly-rtl; }
+.craft { width: 14px; height: 14px; fill: #cfd6ea; opacity: 0.85; }
+.trail {
+  width: 70px;
+  height: 1px;
+  margin-right: -2px;
+  background: linear-gradient(90deg, transparent, rgb(220 228 255 / 35%));
+}
+.beacon {
+  position: absolute;
+  right: 5px;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: #ff6b5e;
+  box-shadow: 0 0 4px 1px rgb(255 107 94 / 80%);
+  animation: blink 1.4s steps(1) infinite;
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+/* Cross the sky in the first part of the cycle, then rest out of view. */
+@keyframes fly-ltr {
+  0% { opacity: 0; transform: translate(-90px, 0) rotate(var(--tilt)) scale(var(--scale)); }
+  2% { opacity: 1; }
+  30% { opacity: 1; }
+  32%, 100% { opacity: 0; transform: translate(calc(100vw + 20px), -40px) rotate(var(--tilt)) scale(var(--scale)); }
+}
+@keyframes fly-rtl {
+  0% { opacity: 0; transform: translate(calc(100vw + 20px), 0) rotate(var(--tilt)) scale(-1, 1) scale(var(--scale)); }
+  2% { opacity: 1; }
+  30% { opacity: 1; }
+  32%, 100% { opacity: 0; transform: translate(-90px, -30px) rotate(var(--tilt)) scale(-1, 1) scale(var(--scale)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .plane { display: none; }
 }
 .sky-head h1 { max-width: 22ch; }
 .sky-head .lede { max-width: 60ch; margin-bottom: 0; }
