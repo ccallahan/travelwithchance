@@ -6,7 +6,7 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 <url>
 <loc>https://blog.travelwithchance.com/</loc>
-<lastmod>2026-11-28T12:20:25-00:00</lastmod>
+<lastmod>2026-11-29T00:10:53-00:00</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.5</priority>
 </url>
@@ -27,21 +27,21 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 <url>
 <loc>https://blog.travelwithchance.com/category/destination-review.html</loc>
-<lastmod>2026-11-28T12:20:25-00:00</lastmod>
+<lastmod>2026-11-29T00:10:53-00:00</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>https://blog.travelwithchance.com/category/events.html</loc>
-<lastmod>2026-11-28T12:20:25-00:00</lastmod>
+<lastmod>2026-11-29T00:10:53-00:00</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>https://blog.travelwithchance.com/category/travel-tips.html</loc>
-<lastmod>2026-11-28T12:20:25-00:00</lastmod>
+<lastmod>2026-11-29T00:10:53-00:00</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.5</priority>
 </url>
@@ -84,6 +84,13 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>https://blog.travelwithchance.com/flying-with-young-level-3-autistic-kiddos-proven-success-strategies.html</loc>
 <lastmod>2026-08-01T19:30:00-05:00</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
+<loc>https://blog.travelwithchance.com/lessons-learned-from-the-november-2026-ground-stop.html</loc>
+<lastmod>2026-11-29T00:30:00-06:00</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.5</priority>
 </url>
